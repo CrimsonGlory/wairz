@@ -27,7 +27,7 @@
     "p-limit": "^7.3.3",
     "radix-ui": "^1.8.1",
     "react": "^19.3.1",
-    "react-arborist": "^4.0.2",
+    "react-arborist": "^5.0.0",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.7",
